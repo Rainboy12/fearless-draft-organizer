@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fearless Draft Organizer — LoL Macro Scouting &amp; Draft Management</title>
+<meta name="description" content="Modular Draft Organizer for League of Legends with full Fearless Draft support. Champion pool, pick/ban tracking, series memory and GRID-derived draft recommendations for coaches and analysts. Built for the Cloud9 x JetBrains Sky's The Limit hackathon (Category 2).">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="logo">FDO</div>
+    <div>
+      <h1>Fearless Draft Organizer</h1>
+      <p>LoL Macro Scouting &amp; Draft Management &middot; Cloud9 x JetBrains &mdash; Sky&rsquo;s The Limit &middot; Category 2</p>
+    </div>
+  </div>
+  <div class="top-actions">
+    <button id="btnExport" class="btn ghost">Export series JSON</button>
+    <button id="btnImport" class="btn ghost">Import</button>
+    <input type="file" id="fileImport" accept="application/json" hidden>
+    <button id="btnReset" class="btn danger">Reset series</button>
+  </div>
+</header>
+
+<main>
+  <!-- Series setup -->
+  <section class="card" id="setupCard">
+    <h2>Series setup</h2>
+    <div class="setup-grid">
+      <label>Blue team <input id="teamBlue" type="text" value="Cloud9 Kia" maxlength="30"></label>
+      <label>Red team <input id="teamRed" type="text" value="T1" maxlength="30"></label>
+      <label>Format
+        <select id="seriesFormat">
+          <option value="3">Best of 3</option>
+          <option value="5" selected>Best of 5</option>
+        </select>
+      </label>
+      <label>Data scope
+        <select id="dataScope">
+          <option value="all" selected>All leagues (GRID aggregates)</option>
+        </select>
+      </label>
+    </div>
+    <div class="game-tabs" id="gameTabs"></div>
+    <div class="scoreboard" id="scoreboard"></div>
+    <p class="hint" id="dataNote">Loading GRID-derived aggregates&hellip;</p>
+  </section>
+
+  <div class="layout">
+    <!-- Draft board -->
+    <section class="card draft-card">
+      <h2>Draft board <span class="game-label" id="gameLabel">Game 1</span></h2>
+      <p class="hint">Click a draft slot, then click a champion in the pool to fill it. Click a filled slot to clear it. Bans do <strong>not</strong> lock a champion under Fearless rules &mdash; only <strong>picks</strong> from earlier games do.</p>
+      <div class="draft-columns">
+        <div class="side blue">
+          <h3 id="blueName">Blue</h3>
+          <div class="slots" id="blueSlots"></div>
+        </div>
+        <div class="side red">
+          <h3 id="redName">Red</h3>
+          <div class="slots" id="redSlots"></div>
+        </div>
+      </div>
+      <div class="winner-row">
+        <span>Winner of this game:</span>
+        <button class="btn small" data-winner="blue">Blue wins</button>
+        <button class="btn small" data-winner="red">Red wins</button>
+        <button class="btn small ghost" data-winner="">Clear</button>
+        <span id="winnerLabel" class="winner-label"></span>
+      </div>
+    </section>
+
+    <!-- Fearless panel -->
+    <section class="card fearless-card">
+      <h2>Fearless lock <span class="badge" id="lockCount">0 locked</span></h2>
+      <p class="hint">Champions picked in earlier games of this series cannot be picked again. This is the heart of Fearless Draft: the pool shrinks every game, so game 4&ndash;5 drafts are won in preparation.</p>
+      <div id="lockedList" class="locked-list"><p class="muted">No champions locked yet &mdash; finish a game&rsquo;s picks and move on.</p></div>
+      <h3>Pool remaining by role</h3>
+      <div id="poolByRole" class="pool-roles"></div>
+    </section>
+  </div>
+
+  <!-- Recommendations -->
+  <section class="card">
+    <h2>Coach recommendations <span class="muted small">from GRID aggregates &mdash; only champions still available under Fearless rules</span></h2>
+    <div class="rec-grid" id="recGrid"></div>
+  </section>
+
+  <!-- Champion pool -->
+  <section class="card">
+    <h2>Champion pool <span class="muted small" id="poolCount"></span></h2>
+    <div class="pool-controls">
+      <input id="search" type="search" placeholder="Search champion&hellip;" autocomplete="off">
+      <div class="role-filters" id="roleFilters">
+        <button data-role="All" class="active">All</button>
+        <button data-role="Top">Top</button>
+        <button data-role="Jungle">Jungle</button>
+        <button data-role="Mid">Mid</button>
+        <button data-role="ADC">ADC</button>
+        <button data-role="Support">Support</button>
+      </div>
+      <select id="sortBy">
+        <option value="score">Sort: draft score</option>
+        <option value="winRate">Sort: win rate</option>
+        <option value="presence">Sort: presence (pick+ban)</option>
+        <option value="name">Sort: name A&ndash;Z</option>
+      </select>
+    </div>
+    <div class="legend">
+      <span><i class="dot avail"></i> Available</span>
+      <span><i class="dot picked"></i> Picked this game</span>
+      <span><i class="dot banned"></i> Banned this game</span>
+      <span><i class="dot locked"></i> Fearless-locked (picked in an earlier game)</span>
+      <span><i class="dot nodata"></i> No pro-series data yet</span>
+    </div>
+    <div class="champ-grid" id="champGrid"></div>
+  </section>
+
+  <section class="card">
+    <h2>How this helps a coach</h2>
+    <ol class="coach-list">
+      <li><strong>See the shrinking pool.</strong> Fearless Draft removes every previously picked champion. The lock panel and per-role pool counts show exactly what is left before game 4 and 5.</li>
+      <li><strong>Draft with evidence, not vibes.</strong> Every champion card carries its pro win rate and presence from 745 GRID LoL series (LCK, LEC, LTA North/South, LCS). Recommendations rank only the champions still legally pickable.</li>
+      <li><strong>Plan the whole series, not one game.</strong> Save a strong pocket pick for game 5 and it stays available; burn it in game 1 and it is gone. The series view makes that trade-off visible.</li>
+    </ol>
+    <p class="muted small">Data: derived aggregates (win rate, pick/ban rate) computed from the official GRID starter dataset for this hackathon. Raw GRID data is never shipped in this repo or site. See <a href="METHODOLOGY.md">METHODOLOGY.md</a>.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Fearless Draft Organizer &middot; Built for Cloud9 x JetBrains &mdash; Sky&rsquo;s The Limit (Category 2: LoL Macro Scouting &amp; Draft Management) &middot; MIT licensed &middot; Not affiliated with Riot Games, Cloud9, GRID, or JetBrains.</p>
+</footer>
+
+<script src="champions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

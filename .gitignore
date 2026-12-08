@@ -1,0 +1,13 @@
+# data/raw/ — local only, NEVER commit
+# Raw GRID starter data is licensed for this hackathon only and must not be
+# committed or redistributed. Aggregates only: see data/README.md.
+data/raw/
+*.ndjson
+*.parquet
+*.csv
+*.jsonl
+# OS / editor noise
+.DS_Store
+Thumbs.db
+# Node (unused — this is a zero-dependency static site)
+node_modules/

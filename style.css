@@ -1,0 +1,89 @@
+:root{
+  --bg:#0b1220; --card:#111c30; --card2:#0e1828; --line:#22314d;
+  --text:#e8eef7; --muted:#93a3bd; --accent:#38bdf8; --blue:#3b82f6;
+  --red:#ef4444; --green:#22c55e; --amber:#f59e0b; --purple:#a78bfa;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text)}
+a{color:var(--accent)}
+.topbar{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding:18px 22px;background:linear-gradient(90deg,#0e1a33,#12233d);border-bottom:1px solid var(--line)}
+.brand{display:flex;gap:14px;align-items:center}
+.logo{width:52px;height:52px;border-radius:12px;background:linear-gradient(135deg,#38bdf8,#6366f1);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;color:#fff}
+.brand h1{margin:0;font-size:22px}
+.brand p{margin:2px 0 0;color:var(--muted);font-size:13px}
+.top-actions{display:flex;gap:8px;flex-wrap:wrap}
+main{max-width:1180px;margin:0 auto;padding:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:16px}
+.card h2{margin:0 0 10px;font-size:18px}
+.card h3{margin:14px 0 8px;font-size:15px}
+.muted{color:var(--muted)} .small{font-size:12px}
+.hint{color:var(--muted);font-size:13px;line-height:1.5}
+.btn{background:var(--accent);color:#06202e;border:0;border-radius:8px;padding:9px 14px;font-weight:600;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.btn.danger{background:transparent;color:#f87171;border:1px solid #7f1d1d}
+.btn.small{padding:6px 10px;font-size:13px}
+.btn:hover{filter:brightness(1.15)}
+.setup-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.setup-grid label{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--muted)}
+input,select{background:var(--card2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:9px 10px;font-size:14px;width:100%}
+.game-tabs{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.game-tabs button{background:var(--card2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 14px;cursor:pointer;font-weight:600}
+.game-tabs button.active{background:var(--accent);color:#06202e;border-color:var(--accent)}
+.game-tabs button.done{border-color:var(--green);color:var(--green)}
+.scoreboard{margin-top:12px;font-weight:700;font-size:15px}
+.layout{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
+@media(max-width:900px){.layout{grid-template-columns:1fr}}
+.draft-columns{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.side h3{margin:0 0 8px}
+.side.blue h3{color:#60a5fa}.side.red h3{color:#f87171}
+.slots{display:flex;flex-direction:column;gap:6px}
+.slot{display:flex;align-items:center;gap:8px;background:var(--card2);border:1px dashed var(--line);border-radius:8px;padding:8px 10px;cursor:pointer;font-size:13px;min-height:38px}
+.slot .tag{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.4px;color:var(--muted);min-width:44px}
+.slot.filled{border-style:solid;border-color:var(--accent)}
+.slot.selected{outline:2px solid var(--accent)}
+.slot .who{flex:1;font-weight:600}
+.slot .clear{color:var(--muted)}
+.winner-row{margin-top:14px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px}
+.winner-label{font-weight:700;color:var(--green)}
+.badge{background:var(--purple);color:#fff;border-radius:20px;padding:2px 10px;font-size:12px;vertical-align:middle}
+.locked-list{display:flex;flex-wrap:wrap;gap:6px}
+.lock-chip{background:#2a1a3d;border:1px solid #6d28d9;color:#d8b4fe;border-radius:20px;padding:4px 10px;font-size:12px}
+.pool-roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:8px}
+.pool-role{background:var(--card2);border:1px solid var(--line);border-radius:8px;padding:8px;text-align:center}
+.pool-role b{display:block;font-size:20px}
+.pool-role span{font-size:12px;color:var(--muted)}
+.rec-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.rec-role{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:12px}
+.rec-role h4{margin:0 0 8px;font-size:14px}
+.rec-item{display:flex;justify-content:space-between;gap:8px;font-size:13px;padding:5px 0;border-top:1px solid var(--line)}
+.rec-item:first-of-type{border-top:0}
+.rec-item .wr{color:var(--green);font-weight:700}
+.rec-item .nodata{color:var(--muted)}
+.pool-controls{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.pool-controls input{flex:1;min-width:200px}
+.pool-controls select{width:auto}
+.role-filters{display:flex;gap:6px;flex-wrap:wrap}
+.role-filters button{background:var(--card2);color:var(--text);border:1px solid var(--line);border-radius:20px;padding:7px 13px;cursor:pointer}
+.role-filters button.active{background:var(--accent);color:#06202e;border-color:var(--accent)}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-bottom:12px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px}
+.dot.avail{background:var(--green)}.dot.picked{background:var(--accent)}.dot.banned{background:var(--red)}
+.dot.locked{background:var(--purple)}.dot.nodata{background:#475569}
+.champ-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:10px}
+.champ{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:10px;cursor:pointer;text-align:left;color:var(--text)}
+.champ:hover{border-color:var(--accent)}
+.champ .name{font-weight:700;font-size:14px}
+.champ .roles{font-size:11px;color:var(--muted);margin:2px 0 6px}
+.champ .stats{font-size:12px;line-height:1.6}
+.champ .stats b{color:var(--green)}
+.champ .status{font-size:11px;font-weight:700;margin-top:6px;text-transform:uppercase;letter-spacing:.4px}
+.champ.st-picked{border-color:var(--accent);background:#0c2233}
+.champ.st-banned{border-color:var(--red);opacity:.75}
+.champ.st-locked{border-color:var(--purple);opacity:.55;cursor:not-allowed}
+.champ.st-locked .status{color:#c084fc}
+.champ.st-picked .status{color:var(--accent)}
+.champ.st-banned .status{color:#f87171}
+.champ.st-available .status{color:var(--green)}
+.champ.st-nodata .status{color:var(--muted)}
+.coach-list li{margin-bottom:8px;line-height:1.55}
+footer{max-width:1180px;margin:0 auto;padding:10px 22px 30px;color:var(--muted);font-size:12px;line-height:1.6}
