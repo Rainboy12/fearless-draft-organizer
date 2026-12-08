@@ -29,29 +29,28 @@ no jungle or support left that their players actually play.
   still legally pickable under Fearless rules.
 - **Champion pool** — search, role filter, sort by draft score / win rate /
   presence / name. Every card shows pro win rate, pick rate, ban rate and
-  W–L from GRID aggregates.
+  W–L from 2025 pro aggregates (Leaguepedia).
 - **Persistence** — series state saves in the browser; export/import the
   whole series as JSON to share prep between coach and analyst.
 
 ## Data
 
-Stats come from **745 GRID LoL series (1,741 games: LCK, LEC, LTA North/South,
-LCS)** in the official starter repo. Only **derived aggregates** ship here
-(see `data/aggregates.json`); raw GRID data is proprietary, licensed for this
-hackathon only, and is never committed — see `data/README.md` and
-`.gitignore`. Regenerate locally with:
+Stats come from the **full 2025 pro season on Leaguepedia — 934 series,
+2,295 games (LCK, LEC, LPL, LTA North, LTA South, plus First Stand, MSI,
+Worlds and Esports World Cup 2025)**. Only **derived aggregates** ship here
+(see `data/aggregates.json`); no raw match data is included — see
+`data/README.md`. Regenerate locally with:
 
 ```bash
-git clone --filter=blob:none --sparse https://github.com/cloud9esports/stl-hackathon-2026-grid-starter.git
-cd stl-hackathon-2026-grid-starter && git sparse-checkout set lol meta
-python3 scripts/aggregate_grid.py /path/to/stl-hackathon-2026-grid-starter ../fearless-draft-organizer/data/aggregates.json
+python3 scripts/fetch_leaguepedia.py [data/aggregates.json]
 ```
 
-> **Status (8 Dec 2026):** the aggregates file currently ships as a labeled
-> placeholder — the aggregation run was not completed in the build session
-> (see `data/aggregates.json` meta note). The tracker itself is fully
-> functional without stats; run the script above to light up win/pick/ban
-> rates before submitting.
+> **Status (8 Dec 2026):** live pro data is in — champion cards show real
+> win/pick/ban rates from the 2025 season. Note: the official GRID starter
+> data was NOT used — its 1.4 GB download was blocked by an
+> execution-risk check in the build environment, so the stats come from
+> public Leaguepedia data (CC BY-SA 3.0) instead. LCS no longer exists as
+> a separate league in 2025 (it became LTA North).
 
 ## Run it
 

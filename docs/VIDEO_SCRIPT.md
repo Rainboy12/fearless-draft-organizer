@@ -15,8 +15,9 @@ idea per shot. No facecam needed; cursor + voice is enough.
 **0:15–0:50 — Draft a game (click through picks/bans on Game 1)**
 > "Here is game one of a best-of-five, Cloud9 Kia versus T1. I fill the
 > draft board in the official pick-ban order — click a slot, click a
-> champion. Every card shows its pro win rate and pick-ban rate from 745
-> GRID series across LCK, LEC, LTA and LCS."
+> champion. Every card shows its pro win rate and pick-ban rate from 934
+> pro series in the 2025 season across LCK, LEC, LPL, LTA, First Stand,
+> MSI, Worlds and Esports World Cup."
 - Fill ~6 picks/bans live. Mark Blue as winner.
 
 **0:50–1:25 — The Fearless lock (switch to Game 2)**
@@ -39,7 +40,7 @@ idea per shot. No facecam needed; cursor + voice is enough.
 > and an analyst can share prep. It's a free static site — no account, no
 > server. Built for the Cloud9 x JetBrains Sky's The Limit hackathon,
 > Category 2, with IntelliJ IDEA Community Edition, using derived
-> aggregates from the official GRID starter data."
+> aggregates from public Leaguepedia 2025 pro season data."
 - Click Export to show the JSON download.
 
 **2:25–2:30 — End card (show the repo URL on screen)**

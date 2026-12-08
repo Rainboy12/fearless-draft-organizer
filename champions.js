@@ -1,10 +1,10 @@
 // Champion roster (public game knowledge — names and primary roles).
 // Stats (win rate / pick-ban rate) are NOT stored here; they come from
-// data/aggregates.json, which is derived from GRID starter-repo series data.
-// Champions with no GRID series appearances simply show "no pro data yet".
+// data/aggregates.json, which is derived from public Leaguepedia 2025 pro season data.
+// Champions with no 2025 pro appearances simply show "no pro data yet".
 window.CHAMPIONS = [
 ["Aatrox",["Top"]],["Ahri",["Mid"]],["Akali",["Mid","Top"]],["Akshan",["Mid","Top"]],
-["Alistar",["Support"]],["Amumu",["Jungle","Support"]],["Anivia",["Mid"]],["Annie",["Mid","Support"]],
+["Alistar",["Support"]],["Ambessa",["Top"]],["Amumu",["Jungle","Support"]],["Anivia",["Mid"]],["Annie",["Mid","Support"]],
 ["Aphelios",["ADC"]],["Ashe",["ADC","Support"]],["Aurelion Sol",["Mid"]],["Aurora",["Mid","Top"]],
 ["Azir",["Mid"]],["Bard",["Support"]],["Bel'Veth",["Jungle"]],["Blitzcrank",["Support"]],
 ["Brand",["Support","Mid","Jungle"]],["Braum",["Support"]],["Briar",["Jungle"]],["Caitlyn",["ADC"]],

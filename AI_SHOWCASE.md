@@ -24,17 +24,16 @@
    which is what guarantees the three views can never disagree.
 3. **Git integration** — the pre-push data check (`git ls-files` for
    `.zst/.jsonl/.parquet`) ran from the IDE's terminal before every push;
-   the data-license rule (no raw GRID data in the repo, ever) is enforced by
+   the data-license rule (no raw match data in the repo, ever) is enforced by
    `.gitignore` plus that manual check.
 
 ## What Junie / AI Ultimate would have changed (honest note)
 
 Junie and AI Ultimate were not available in this build (no code yet), so
 nothing here was AI-generated. The place they would have helped most is the
-aggregation script: streaming 745 `.zst` feeds and handling GRID undo (`!`)
-events and the two-session series edge case is exactly the kind of
+data fetch script: paginating the Leaguepedia Cargo API and reconciling
+picks/wins/bans across 2,295 games is exactly the kind of
 boilerplate-plus-edge-cases a coding agent is good at — with the human
 reviewing the lock/win logic, which must be exactly right. If the trial code
-arrives before the submission deadline, the plan is to re-run the aggregation
-and a Junie review pass on `scripts/aggregate_grid.py` and record the
-results here.
+arrives before the submission deadline, the plan is to run a Junie review
+pass on `scripts/fetch_leaguepedia.py` and record the results here.

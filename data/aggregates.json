@@ -1,1 +1,1585 @@
-{"champions":{},"meta":{"bans_note":"Not counted yet.","champions_with_data":0,"games_count":1741,"generated":null,"leagues":["LCK","LEC","LTA North","LTA South","LCS"],"license":"Derived aggregates only. Raw GRID data is proprietary, licensed for this hackathon only, and is NOT included.","note":"This placeholder ships so the draft tracker works end to end. Run scripts/aggregate_grid.py against a local clone of the starter repo (kept OUTSIDE this repo) to fill in real per-champion win/pick/ban rates. See data/README.md. The aggregation step was not run in this build session: fetching the 1.4 GB starter repo was stopped by an execution-risk flag on the clone, so the parent agent / user must run the aggregation step (or approve re-running it) before the stats go live.","series_count":745,"source":"GRID starter repo (cloud9esports/stl-hackathon-2026-grid-starter), LoL only","status":"PENDING — GRID aggregates not yet computed"}}
+{
+ "meta": {
+  "source": "Leaguepedia (lol.fandom.com) Cargo API, ScoreboardGames + MatchSchedule, 2025 pro season",
+  "series_count": 934,
+  "games_count": 2295,
+  "leagues": [
+   "LCK",
+   "LEC",
+   "LPL",
+   "LTA North",
+   "LTA South",
+   "First Stand 2025",
+   "MSI 2025",
+   "Worlds 2025",
+   "Esports World Cup 2025"
+  ],
+  "champions_with_data": 156,
+  "bans_note": "counted from Leaguepedia ScoreboardGames Team1Bans/Team2Bans",
+  "license": "Derived aggregates only. Source data: Leaguepedia (CC BY-SA 3.0), https://lol.fandom.com. No raw match data is included.",
+  "generated": "2026-12-08T05:43:32Z",
+  "snapshot": "2025-01-01 to 2025-12-31 (full 2025 pro season)"
+ },
+ "champions": {
+  "Aatrox": {
+   "games": 195,
+   "picks": 195,
+   "bans": 39,
+   "wins": 94,
+   "winRate": 0.4821,
+   "pickRate": 0.085,
+   "banRate": 0.017,
+   "presence": 0.102
+  },
+  "Ahri": {
+   "games": 352,
+   "picks": 352,
+   "bans": 168,
+   "wins": 155,
+   "winRate": 0.4403,
+   "pickRate": 0.1534,
+   "banRate": 0.0732,
+   "presence": 0.2266
+  },
+  "Akali": {
+   "games": 163,
+   "picks": 163,
+   "bans": 183,
+   "wins": 77,
+   "winRate": 0.4724,
+   "pickRate": 0.071,
+   "banRate": 0.0797,
+   "presence": 0.1508
+  },
+  "Alistar": {
+   "games": 619,
+   "picks": 619,
+   "bans": 455,
+   "wins": 329,
+   "winRate": 0.5315,
+   "pickRate": 0.2697,
+   "banRate": 0.1983,
+   "presence": 0.468
+  },
+  "Ambessa": {
+   "games": 531,
+   "picks": 531,
+   "bans": 375,
+   "wins": 241,
+   "winRate": 0.4539,
+   "pickRate": 0.2314,
+   "banRate": 0.1634,
+   "presence": 0.3948
+  },
+  "Amumu": {
+   "games": 4,
+   "picks": 4,
+   "bans": 1,
+   "wins": 2,
+   "winRate": 0.5,
+   "pickRate": 0.0017,
+   "banRate": 0.0004,
+   "presence": 0.0022
+  },
+  "Anivia": {
+   "games": 13,
+   "picks": 13,
+   "bans": 3,
+   "wins": 7,
+   "winRate": 0.5385,
+   "pickRate": 0.0057,
+   "banRate": 0.0013,
+   "presence": 0.007
+  },
+  "Annie": {
+   "games": 252,
+   "picks": 252,
+   "bans": 261,
+   "wins": 140,
+   "winRate": 0.5556,
+   "pickRate": 0.1098,
+   "banRate": 0.1137,
+   "presence": 0.2235
+  },
+  "Aphelios": {
+   "games": 47,
+   "picks": 47,
+   "bans": 12,
+   "wins": 19,
+   "winRate": 0.4043,
+   "pickRate": 0.0205,
+   "banRate": 0.0052,
+   "presence": 0.0257
+  },
+  "Ashe": {
+   "games": 186,
+   "picks": 186,
+   "bans": 222,
+   "wins": 94,
+   "winRate": 0.5054,
+   "pickRate": 0.081,
+   "banRate": 0.0967,
+   "presence": 0.1778
+  },
+  "Aurelion Sol": {
+   "games": 12,
+   "picks": 12,
+   "bans": 8,
+   "wins": 7,
+   "winRate": 0.5833,
+   "pickRate": 0.0052,
+   "banRate": 0.0035,
+   "presence": 0.0087
+  },
+  "Aurora": {
+   "games": 433,
+   "picks": 433,
+   "bans": 375,
+   "wins": 208,
+   "winRate": 0.4804,
+   "pickRate": 0.1887,
+   "banRate": 0.1634,
+   "presence": 0.3521
+  },
+  "Azir": {
+   "games": 449,
+   "picks": 449,
+   "bans": 876,
+   "wins": 220,
+   "winRate": 0.49,
+   "pickRate": 0.1956,
+   "banRate": 0.3817,
+   "presence": 0.5773
+  },
+  "Bard": {
+   "games": 159,
+   "picks": 159,
+   "bans": 153,
+   "wins": 74,
+   "winRate": 0.4654,
+   "pickRate": 0.0693,
+   "banRate": 0.0667,
+   "presence": 0.1359
+  },
+  "Blitzcrank": {
+   "games": 50,
+   "picks": 50,
+   "bans": 42,
+   "wins": 28,
+   "winRate": 0.56,
+   "pickRate": 0.0218,
+   "banRate": 0.0183,
+   "presence": 0.0401
+  },
+  "Brand": {
+   "games": 11,
+   "picks": 11,
+   "bans": 1,
+   "wins": 3,
+   "winRate": 0.2727,
+   "pickRate": 0.0048,
+   "banRate": 0.0004,
+   "presence": 0.0052
+  },
+  "Braum": {
+   "games": 394,
+   "picks": 394,
+   "bans": 334,
+   "wins": 201,
+   "winRate": 0.5102,
+   "pickRate": 0.1717,
+   "banRate": 0.1455,
+   "presence": 0.3172
+  },
+  "Caitlyn": {
+   "games": 102,
+   "picks": 102,
+   "bans": 129,
+   "wins": 57,
+   "winRate": 0.5588,
+   "pickRate": 0.0444,
+   "banRate": 0.0562,
+   "presence": 0.1007
+  },
+  "Camille": {
+   "games": 82,
+   "picks": 82,
+   "bans": 48,
+   "wins": 50,
+   "winRate": 0.6098,
+   "pickRate": 0.0357,
+   "banRate": 0.0209,
+   "presence": 0.0566
+  },
+  "Cassiopeia": {
+   "games": 54,
+   "picks": 54,
+   "bans": 63,
+   "wins": 27,
+   "winRate": 0.5,
+   "pickRate": 0.0235,
+   "banRate": 0.0275,
+   "presence": 0.051
+  },
+  "Cho'Gath": {
+   "games": 52,
+   "picks": 52,
+   "bans": 10,
+   "wins": 26,
+   "winRate": 0.5,
+   "pickRate": 0.0227,
+   "banRate": 0.0044,
+   "presence": 0.027
+  },
+  "Corki": {
+   "games": 518,
+   "picks": 518,
+   "bans": 227,
+   "wins": 214,
+   "winRate": 0.4131,
+   "pickRate": 0.2257,
+   "banRate": 0.0989,
+   "presence": 0.3246
+  },
+  "Darius": {
+   "games": 0,
+   "picks": 0,
+   "bans": 2,
+   "wins": 0,
+   "winRate": 0,
+   "pickRate": 0.0,
+   "banRate": 0.0009,
+   "presence": 0.0009
+  },
+  "Diana": {
+   "games": 6,
+   "picks": 6,
+   "bans": 4,
+   "wins": 0,
+   "winRate": 0.0,
+   "pickRate": 0.0026,
+   "banRate": 0.0017,
+   "presence": 0.0044
+  },
+  "Dr. Mundo": {
+   "games": 20,
+   "picks": 20,
+   "bans": 10,
+   "wins": 12,
+   "winRate": 0.6,
+   "pickRate": 0.0087,
+   "banRate": 0.0044,
+   "presence": 0.0131
+  },
+  "Draven": {
+   "games": 40,
+   "picks": 40,
+   "bans": 111,
+   "wins": 17,
+   "winRate": 0.425,
+   "pickRate": 0.0174,
+   "banRate": 0.0484,
+   "presence": 0.0658
+  },
+  "Ekko": {
+   "games": 2,
+   "picks": 2,
+   "bans": 1,
+   "wins": 1,
+   "winRate": 0.5,
+   "pickRate": 0.0009,
+   "banRate": 0.0004,
+   "presence": 0.0013
+  },
+  "Elise": {
+   "games": 74,
+   "picks": 74,
+   "bans": 84,
+   "wins": 35,
+   "winRate": 0.473,
+   "pickRate": 0.0322,
+   "banRate": 0.0366,
+   "presence": 0.0688
+  },
+  "Ezreal": {
+   "games": 506,
+   "picks": 506,
+   "bans": 400,
+   "wins": 247,
+   "winRate": 0.4881,
+   "pickRate": 0.2205,
+   "banRate": 0.1743,
+   "presence": 0.3948
+  },
+  "Fiddlesticks": {
+   "games": 4,
+   "picks": 4,
+   "bans": 2,
+   "wins": 3,
+   "winRate": 0.75,
+   "pickRate": 0.0017,
+   "banRate": 0.0009,
+   "presence": 0.0026
+  },
+  "Fiora": {
+   "games": 8,
+   "picks": 8,
+   "bans": 1,
+   "wins": 4,
+   "winRate": 0.5,
+   "pickRate": 0.0035,
+   "banRate": 0.0004,
+   "presence": 0.0039
+  },
+  "Galio": {
+   "games": 334,
+   "picks": 334,
+   "bans": 267,
+   "wins": 167,
+   "winRate": 0.5,
+   "pickRate": 0.1455,
+   "banRate": 0.1163,
+   "presence": 0.2619
+  },
+  "Gangplank": {
+   "games": 17,
+   "picks": 17,
+   "bans": 4,
+   "wins": 6,
+   "winRate": 0.3529,
+   "pickRate": 0.0074,
+   "banRate": 0.0017,
+   "presence": 0.0092
+  },
+  "Garen": {
+   "games": 7,
+   "picks": 7,
+   "bans": 5,
+   "wins": 3,
+   "winRate": 0.4286,
+   "pickRate": 0.0031,
+   "banRate": 0.0022,
+   "presence": 0.0052
+  },
+  "Gnar": {
+   "games": 187,
+   "picks": 187,
+   "bans": 123,
+   "wins": 89,
+   "winRate": 0.4759,
+   "pickRate": 0.0815,
+   "banRate": 0.0536,
+   "presence": 0.1351
+  },
+  "Gragas": {
+   "games": 91,
+   "picks": 91,
+   "bans": 31,
+   "wins": 47,
+   "winRate": 0.5165,
+   "pickRate": 0.0397,
+   "banRate": 0.0135,
+   "presence": 0.0532
+  },
+  "Graves": {
+   "games": 1,
+   "picks": 1,
+   "bans": 1,
+   "wins": 0,
+   "winRate": 0.0,
+   "pickRate": 0.0004,
+   "banRate": 0.0004,
+   "presence": 0.0009
+  },
+  "Gwen": {
+   "games": 349,
+   "picks": 349,
+   "bans": 828,
+   "wins": 177,
+   "winRate": 0.5072,
+   "pickRate": 0.1521,
+   "banRate": 0.3608,
+   "presence": 0.5129
+  },
+  "Hecarim": {
+   "games": 1,
+   "picks": 1,
+   "bans": 0,
+   "wins": 1,
+   "winRate": 1.0,
+   "pickRate": 0.0004,
+   "banRate": 0.0,
+   "presence": 0.0004
+  },
+  "Hwei": {
+   "games": 75,
+   "picks": 75,
+   "bans": 37,
+   "wins": 34,
+   "winRate": 0.4533,
+   "pickRate": 0.0327,
+   "banRate": 0.0161,
+   "presence": 0.0488
+  },
+  "Irelia": {
+   "games": 3,
+   "picks": 3,
+   "bans": 4,
+   "wins": 1,
+   "winRate": 0.3333,
+   "pickRate": 0.0013,
+   "banRate": 0.0017,
+   "presence": 0.0031
+  },
+  "Ivern": {
+   "games": 37,
+   "picks": 37,
+   "bans": 54,
+   "wins": 19,
+   "winRate": 0.5135,
+   "pickRate": 0.0161,
+   "banRate": 0.0235,
+   "presence": 0.0397
+  },
+  "Janna": {
+   "games": 3,
+   "picks": 3,
+   "bans": 1,
+   "wins": 2,
+   "winRate": 0.6667,
+   "pickRate": 0.0013,
+   "banRate": 0.0004,
+   "presence": 0.0017
+  },
+  "Jarvan IV": {
+   "games": 208,
+   "picks": 208,
+   "bans": 118,
+   "wins": 118,
+   "winRate": 0.5673,
+   "pickRate": 0.0906,
+   "banRate": 0.0514,
+   "presence": 0.142
+  },
+  "Jax": {
+   "games": 236,
+   "picks": 236,
+   "bans": 225,
+   "wins": 121,
+   "winRate": 0.5127,
+   "pickRate": 0.1028,
+   "banRate": 0.098,
+   "presence": 0.2009
+  },
+  "Jayce": {
+   "games": 342,
+   "picks": 342,
+   "bans": 492,
+   "wins": 167,
+   "winRate": 0.4883,
+   "pickRate": 0.149,
+   "banRate": 0.2144,
+   "presence": 0.3634
+  },
+  "Jhin": {
+   "games": 372,
+   "picks": 372,
+   "bans": 161,
+   "wins": 169,
+   "winRate": 0.4543,
+   "pickRate": 0.1621,
+   "banRate": 0.0702,
+   "presence": 0.2322
+  },
+  "Jinx": {
+   "games": 102,
+   "picks": 102,
+   "bans": 46,
+   "wins": 54,
+   "winRate": 0.5294,
+   "pickRate": 0.0444,
+   "banRate": 0.02,
+   "presence": 0.0645
+  },
+  "K'Sante": {
+   "games": 360,
+   "picks": 360,
+   "bans": 181,
+   "wins": 164,
+   "winRate": 0.4556,
+   "pickRate": 0.1569,
+   "banRate": 0.0789,
+   "presence": 0.2357
+  },
+  "Kai'Sa": {
+   "games": 454,
+   "picks": 454,
+   "bans": 403,
+   "wins": 236,
+   "winRate": 0.5198,
+   "pickRate": 0.1978,
+   "banRate": 0.1756,
+   "presence": 0.3734
+  },
+  "Kalista": {
+   "games": 198,
+   "picks": 198,
+   "bans": 873,
+   "wins": 109,
+   "winRate": 0.5505,
+   "pickRate": 0.0863,
+   "banRate": 0.3804,
+   "presence": 0.4667
+  },
+  "Karma": {
+   "games": 143,
+   "picks": 143,
+   "bans": 157,
+   "wins": 77,
+   "winRate": 0.5385,
+   "pickRate": 0.0623,
+   "banRate": 0.0684,
+   "presence": 0.1307
+  },
+  "Karthus": {
+   "games": 6,
+   "picks": 6,
+   "bans": 2,
+   "wins": 4,
+   "winRate": 0.6667,
+   "pickRate": 0.0026,
+   "banRate": 0.0009,
+   "presence": 0.0035
+  },
+  "Kassadin": {
+   "games": 10,
+   "picks": 10,
+   "bans": 2,
+   "wins": 6,
+   "winRate": 0.6,
+   "pickRate": 0.0044,
+   "banRate": 0.0009,
+   "presence": 0.0052
+  },
+  "Kayle": {
+   "games": 1,
+   "picks": 1,
+   "bans": 0,
+   "wins": 1,
+   "winRate": 1.0,
+   "pickRate": 0.0004,
+   "banRate": 0.0,
+   "presence": 0.0004
+  },
+  "Kennen": {
+   "games": 25,
+   "picks": 25,
+   "bans": 13,
+   "wins": 15,
+   "winRate": 0.6,
+   "pickRate": 0.0109,
+   "banRate": 0.0057,
+   "presence": 0.0166
+  },
+  "Kha'Zix": {
+   "games": 4,
+   "picks": 4,
+   "bans": 0,
+   "wins": 1,
+   "winRate": 0.25,
+   "pickRate": 0.0017,
+   "banRate": 0.0,
+   "presence": 0.0017
+  },
+  "Kindred": {
+   "games": 20,
+   "picks": 20,
+   "bans": 27,
+   "wins": 7,
+   "winRate": 0.35,
+   "pickRate": 0.0087,
+   "banRate": 0.0118,
+   "presence": 0.0205
+  },
+  "Kled": {
+   "games": 8,
+   "picks": 8,
+   "bans": 1,
+   "wins": 3,
+   "winRate": 0.375,
+   "pickRate": 0.0035,
+   "banRate": 0.0004,
+   "presence": 0.0039
+  },
+  "Kog'Maw": {
+   "games": 6,
+   "picks": 6,
+   "bans": 0,
+   "wins": 3,
+   "winRate": 0.5,
+   "pickRate": 0.0026,
+   "banRate": 0.0,
+   "presence": 0.0026
+  },
+  "LeBlanc": {
+   "games": 30,
+   "picks": 30,
+   "bans": 43,
+   "wins": 16,
+   "winRate": 0.5333,
+   "pickRate": 0.0131,
+   "banRate": 0.0187,
+   "presence": 0.0318
+  },
+  "Lee Sin": {
+   "games": 90,
+   "picks": 90,
+   "bans": 62,
+   "wins": 44,
+   "winRate": 0.4889,
+   "pickRate": 0.0392,
+   "banRate": 0.027,
+   "presence": 0.0662
+  },
+  "Leona": {
+   "games": 403,
+   "picks": 403,
+   "bans": 145,
+   "wins": 176,
+   "winRate": 0.4367,
+   "pickRate": 0.1756,
+   "banRate": 0.0632,
+   "presence": 0.2388
+  },
+  "Lillia": {
+   "games": 131,
+   "picks": 131,
+   "bans": 138,
+   "wins": 72,
+   "winRate": 0.5496,
+   "pickRate": 0.0571,
+   "banRate": 0.0601,
+   "presence": 0.1172
+  },
+  "Lissandra": {
+   "games": 8,
+   "picks": 8,
+   "bans": 5,
+   "wins": 4,
+   "winRate": 0.5,
+   "pickRate": 0.0035,
+   "banRate": 0.0022,
+   "presence": 0.0057
+  },
+  "Lucian": {
+   "games": 261,
+   "picks": 261,
+   "bans": 301,
+   "wins": 123,
+   "winRate": 0.4713,
+   "pickRate": 0.1137,
+   "banRate": 0.1312,
+   "presence": 0.2449
+  },
+  "Lulu": {
+   "games": 87,
+   "picks": 87,
+   "bans": 104,
+   "wins": 41,
+   "winRate": 0.4713,
+   "pickRate": 0.0379,
+   "banRate": 0.0453,
+   "presence": 0.0832
+  },
+  "Lux": {
+   "games": 4,
+   "picks": 4,
+   "bans": 1,
+   "wins": 2,
+   "winRate": 0.5,
+   "pickRate": 0.0017,
+   "banRate": 0.0004,
+   "presence": 0.0022
+  },
+  "Malphite": {
+   "games": 2,
+   "picks": 2,
+   "bans": 2,
+   "wins": 0,
+   "winRate": 0.0,
+   "pickRate": 0.0009,
+   "banRate": 0.0009,
+   "presence": 0.0017
+  },
+  "Malzahar": {
+   "games": 2,
+   "picks": 2,
+   "bans": 0,
+   "wins": 0,
+   "winRate": 0.0,
+   "pickRate": 0.0009,
+   "banRate": 0.0,
+   "presence": 0.0009
+  },
+  "Maokai": {
+   "games": 222,
+   "picks": 222,
+   "bans": 252,
+   "wins": 115,
+   "winRate": 0.518,
+   "pickRate": 0.0967,
+   "banRate": 0.1098,
+   "presence": 0.2065
+  },
+  "Mel": {
+   "games": 19,
+   "picks": 19,
+   "bans": 24,
+   "wins": 8,
+   "winRate": 0.4211,
+   "pickRate": 0.0083,
+   "banRate": 0.0105,
+   "presence": 0.0187
+  },
+  "Milio": {
+   "games": 19,
+   "picks": 19,
+   "bans": 2,
+   "wins": 5,
+   "winRate": 0.2632,
+   "pickRate": 0.0083,
+   "banRate": 0.0009,
+   "presence": 0.0092
+  },
+  "Miss Fortune": {
+   "games": 344,
+   "picks": 344,
+   "bans": 245,
+   "wins": 165,
+   "winRate": 0.4797,
+   "pickRate": 0.1499,
+   "banRate": 0.1068,
+   "presence": 0.2566
+  },
+  "Mordekaiser": {
+   "games": 20,
+   "picks": 20,
+   "bans": 10,
+   "wins": 10,
+   "winRate": 0.5,
+   "pickRate": 0.0087,
+   "banRate": 0.0044,
+   "presence": 0.0131
+  },
+  "Morgana": {
+   "games": 11,
+   "picks": 11,
+   "bans": 6,
+   "wins": 4,
+   "winRate": 0.3636,
+   "pickRate": 0.0048,
+   "banRate": 0.0026,
+   "presence": 0.0074
+  },
+  "Naafiri": {
+   "games": 240,
+   "picks": 240,
+   "bans": 279,
+   "wins": 121,
+   "winRate": 0.5042,
+   "pickRate": 0.1046,
+   "banRate": 0.1216,
+   "presence": 0.2261
+  },
+  "Nami": {
+   "games": 70,
+   "picks": 70,
+   "bans": 5,
+   "wins": 30,
+   "winRate": 0.4286,
+   "pickRate": 0.0305,
+   "banRate": 0.0022,
+   "presence": 0.0327
+  },
+  "Nasus": {
+   "games": 2,
+   "picks": 2,
+   "bans": 0,
+   "wins": 1,
+   "winRate": 0.5,
+   "pickRate": 0.0009,
+   "banRate": 0.0,
+   "presence": 0.0009
+  },
+  "Nautilus": {
+   "games": 460,
+   "picks": 460,
+   "bans": 338,
+   "wins": 201,
+   "winRate": 0.437,
+   "pickRate": 0.2004,
+   "banRate": 0.1473,
+   "presence": 0.3477
+  },
+  "Neeko": {
+   "games": 354,
+   "picks": 354,
+   "bans": 609,
+   "wins": 196,
+   "winRate": 0.5537,
+   "pickRate": 0.1542,
+   "banRate": 0.2654,
+   "presence": 0.4196
+  },
+  "Nidalee": {
+   "games": 121,
+   "picks": 121,
+   "bans": 128,
+   "wins": 73,
+   "winRate": 0.6033,
+   "pickRate": 0.0527,
+   "banRate": 0.0558,
+   "presence": 0.1085
+  },
+  "Nilah": {
+   "games": 4,
+   "picks": 4,
+   "bans": 2,
+   "wins": 3,
+   "winRate": 0.75,
+   "pickRate": 0.0017,
+   "banRate": 0.0009,
+   "presence": 0.0026
+  },
+  "Nocturne": {
+   "games": 155,
+   "picks": 155,
+   "bans": 277,
+   "wins": 75,
+   "winRate": 0.4839,
+   "pickRate": 0.0675,
+   "banRate": 0.1207,
+   "presence": 0.1882
+  },
+  "Nunu & Willump": {
+   "games": 1,
+   "picks": 1,
+   "bans": 0,
+   "wins": 0,
+   "winRate": 0.0,
+   "pickRate": 0.0004,
+   "banRate": 0.0,
+   "presence": 0.0004
+  },
+  "Olaf": {
+   "games": 26,
+   "picks": 26,
+   "bans": 24,
+   "wins": 12,
+   "winRate": 0.4615,
+   "pickRate": 0.0113,
+   "banRate": 0.0105,
+   "presence": 0.0218
+  },
+  "Orianna": {
+   "games": 316,
+   "picks": 316,
+   "bans": 258,
+   "wins": 171,
+   "winRate": 0.5411,
+   "pickRate": 0.1377,
+   "banRate": 0.1124,
+   "presence": 0.2501
+  },
+  "Ornn": {
+   "games": 186,
+   "picks": 186,
+   "bans": 105,
+   "wins": 100,
+   "winRate": 0.5376,
+   "pickRate": 0.081,
+   "banRate": 0.0458,
+   "presence": 0.1268
+  },
+  "Pantheon": {
+   "games": 392,
+   "picks": 392,
+   "bans": 669,
+   "wins": 186,
+   "winRate": 0.4745,
+   "pickRate": 0.1708,
+   "banRate": 0.2915,
+   "presence": 0.4623
+  },
+  "Poppy": {
+   "games": 350,
+   "picks": 350,
+   "bans": 834,
+   "wins": 208,
+   "winRate": 0.5943,
+   "pickRate": 0.1525,
+   "banRate": 0.3634,
+   "presence": 0.5159
+  },
+  "Pyke": {
+   "games": 21,
+   "picks": 21,
+   "bans": 17,
+   "wins": 12,
+   "winRate": 0.5714,
+   "pickRate": 0.0092,
+   "banRate": 0.0074,
+   "presence": 0.0166
+  },
+  "Qiyana": {
+   "games": 32,
+   "picks": 32,
+   "bans": 65,
+   "wins": 16,
+   "winRate": 0.5,
+   "pickRate": 0.0139,
+   "banRate": 0.0283,
+   "presence": 0.0423
+  },
+  "Quinn": {
+   "games": 1,
+   "picks": 1,
+   "bans": 0,
+   "wins": 0,
+   "winRate": 0.0,
+   "pickRate": 0.0004,
+   "banRate": 0.0,
+   "presence": 0.0004
+  },
+  "Rakan": {
+   "games": 527,
+   "picks": 527,
+   "bans": 399,
+   "wins": 287,
+   "winRate": 0.5446,
+   "pickRate": 0.2296,
+   "banRate": 0.1739,
+   "presence": 0.4035
+  },
+  "Rammus": {
+   "games": 1,
+   "picks": 1,
+   "bans": 0,
+   "wins": 0,
+   "winRate": 0.0,
+   "pickRate": 0.0004,
+   "banRate": 0.0,
+   "presence": 0.0004
+  },
+  "Rek'Sai": {
+   "games": 28,
+   "picks": 28,
+   "bans": 5,
+   "wins": 15,
+   "winRate": 0.5357,
+   "pickRate": 0.0122,
+   "banRate": 0.0022,
+   "presence": 0.0144
+  },
+  "Rell": {
+   "games": 616,
+   "picks": 616,
+   "bans": 183,
+   "wins": 296,
+   "winRate": 0.4805,
+   "pickRate": 0.2684,
+   "banRate": 0.0797,
+   "presence": 0.3481
+  },
+  "Renata Glasc": {
+   "games": 215,
+   "picks": 215,
+   "bans": 215,
+   "wins": 109,
+   "winRate": 0.507,
+   "pickRate": 0.0937,
+   "banRate": 0.0937,
+   "presence": 0.1874
+  },
+  "Renekton": {
+   "games": 304,
+   "picks": 304,
+   "bans": 263,
+   "wins": 171,
+   "winRate": 0.5625,
+   "pickRate": 0.1325,
+   "banRate": 0.1146,
+   "presence": 0.2471
+  },
+  "Rengar": {
+   "games": 1,
+   "picks": 1,
+   "bans": 0,
+   "wins": 0,
+   "winRate": 0.0,
+   "pickRate": 0.0004,
+   "banRate": 0.0,
+   "presence": 0.0004
+  },
+  "Riven": {
+   "games": 3,
+   "picks": 3,
+   "bans": 1,
+   "wins": 2,
+   "winRate": 0.6667,
+   "pickRate": 0.0013,
+   "banRate": 0.0004,
+   "presence": 0.0017
+  },
+  "Rumble": {
+   "games": 603,
+   "picks": 603,
+   "bans": 662,
+   "wins": 320,
+   "winRate": 0.5307,
+   "pickRate": 0.2627,
+   "banRate": 0.2885,
+   "presence": 0.5512
+  },
+  "Ryze": {
+   "games": 391,
+   "picks": 391,
+   "bans": 219,
+   "wins": 206,
+   "winRate": 0.5269,
+   "pickRate": 0.1704,
+   "banRate": 0.0954,
+   "presence": 0.2658
+  },
+  "Sejuani": {
+   "games": 393,
+   "picks": 393,
+   "bans": 260,
+   "wins": 178,
+   "winRate": 0.4529,
+   "pickRate": 0.1712,
+   "banRate": 0.1133,
+   "presence": 0.2845
+  },
+  "Senna": {
+   "games": 137,
+   "picks": 137,
+   "bans": 128,
+   "wins": 69,
+   "winRate": 0.5036,
+   "pickRate": 0.0597,
+   "banRate": 0.0558,
+   "presence": 0.1155
+  },
+  "Seraphine": {
+   "games": 26,
+   "picks": 26,
+   "bans": 11,
+   "wins": 11,
+   "winRate": 0.4231,
+   "pickRate": 0.0113,
+   "banRate": 0.0048,
+   "presence": 0.0161
+  },
+  "Sett": {
+   "games": 17,
+   "picks": 17,
+   "bans": 11,
+   "wins": 11,
+   "winRate": 0.6471,
+   "pickRate": 0.0074,
+   "banRate": 0.0048,
+   "presence": 0.0122
+  },
+  "Shen": {
+   "games": 43,
+   "picks": 43,
+   "bans": 33,
+   "wins": 15,
+   "winRate": 0.3488,
+   "pickRate": 0.0187,
+   "banRate": 0.0144,
+   "presence": 0.0331
+  },
+  "Shyvana": {
+   "games": 1,
+   "picks": 1,
+   "bans": 0,
+   "wins": 1,
+   "winRate": 1.0,
+   "pickRate": 0.0004,
+   "banRate": 0.0,
+   "presence": 0.0004
+  },
+  "Singed": {
+   "games": 2,
+   "picks": 2,
+   "bans": 0,
+   "wins": 1,
+   "winRate": 0.5,
+   "pickRate": 0.0009,
+   "banRate": 0.0,
+   "presence": 0.0009
+  },
+  "Sion": {
+   "games": 420,
+   "picks": 420,
+   "bans": 255,
+   "wins": 213,
+   "winRate": 0.5071,
+   "pickRate": 0.183,
+   "banRate": 0.1111,
+   "presence": 0.2941
+  },
+  "Sivir": {
+   "games": 225,
+   "picks": 225,
+   "bans": 182,
+   "wins": 119,
+   "winRate": 0.5289,
+   "pickRate": 0.098,
+   "banRate": 0.0793,
+   "presence": 0.1773
+  },
+  "Skarner": {
+   "games": 314,
+   "picks": 314,
+   "bans": 571,
+   "wins": 151,
+   "winRate": 0.4809,
+   "pickRate": 0.1368,
+   "banRate": 0.2488,
+   "presence": 0.3856
+  },
+  "Smolder": {
+   "games": 69,
+   "picks": 69,
+   "bans": 37,
+   "wins": 28,
+   "winRate": 0.4058,
+   "pickRate": 0.0301,
+   "banRate": 0.0161,
+   "presence": 0.0462
+  },
+  "Soraka": {
+   "games": 5,
+   "picks": 5,
+   "bans": 0,
+   "wins": 2,
+   "winRate": 0.4,
+   "pickRate": 0.0022,
+   "banRate": 0.0,
+   "presence": 0.0022
+  },
+  "Swain": {
+   "games": 16,
+   "picks": 16,
+   "bans": 3,
+   "wins": 11,
+   "winRate": 0.6875,
+   "pickRate": 0.007,
+   "banRate": 0.0013,
+   "presence": 0.0083
+  },
+  "Sylas": {
+   "games": 227,
+   "picks": 227,
+   "bans": 212,
+   "wins": 117,
+   "winRate": 0.5154,
+   "pickRate": 0.0989,
+   "banRate": 0.0924,
+   "presence": 0.1913
+  },
+  "Syndra": {
+   "games": 29,
+   "picks": 29,
+   "bans": 13,
+   "wins": 16,
+   "winRate": 0.5517,
+   "pickRate": 0.0126,
+   "banRate": 0.0057,
+   "presence": 0.0183
+  },
+  "Tahm Kench": {
+   "games": 22,
+   "picks": 22,
+   "bans": 13,
+   "wins": 9,
+   "winRate": 0.4091,
+   "pickRate": 0.0096,
+   "banRate": 0.0057,
+   "presence": 0.0153
+  },
+  "Taliyah": {
+   "games": 570,
+   "picks": 570,
+   "bans": 563,
+   "wins": 307,
+   "winRate": 0.5386,
+   "pickRate": 0.2484,
+   "banRate": 0.2453,
+   "presence": 0.4937
+  },
+  "Talon": {
+   "games": 2,
+   "picks": 2,
+   "bans": 0,
+   "wins": 1,
+   "winRate": 0.5,
+   "pickRate": 0.0009,
+   "banRate": 0.0,
+   "presence": 0.0009
+  },
+  "Taric": {
+   "games": 11,
+   "picks": 11,
+   "bans": 0,
+   "wins": 5,
+   "winRate": 0.4545,
+   "pickRate": 0.0048,
+   "banRate": 0.0,
+   "presence": 0.0048
+  },
+  "Thresh": {
+   "games": 25,
+   "picks": 25,
+   "bans": 11,
+   "wins": 11,
+   "winRate": 0.44,
+   "pickRate": 0.0109,
+   "banRate": 0.0048,
+   "presence": 0.0157
+  },
+  "Tristana": {
+   "games": 103,
+   "picks": 103,
+   "bans": 57,
+   "wins": 47,
+   "winRate": 0.4563,
+   "pickRate": 0.0449,
+   "banRate": 0.0248,
+   "presence": 0.0697
+  },
+  "Trundle": {
+   "games": 244,
+   "picks": 244,
+   "bans": 288,
+   "wins": 120,
+   "winRate": 0.4918,
+   "pickRate": 0.1063,
+   "banRate": 0.1255,
+   "presence": 0.2318
+  },
+  "Tryndamere": {
+   "games": 5,
+   "picks": 5,
+   "bans": 3,
+   "wins": 2,
+   "winRate": 0.4,
+   "pickRate": 0.0022,
+   "banRate": 0.0013,
+   "presence": 0.0035
+  },
+  "Twisted Fate": {
+   "games": 36,
+   "picks": 36,
+   "bans": 66,
+   "wins": 15,
+   "winRate": 0.4167,
+   "pickRate": 0.0157,
+   "banRate": 0.0288,
+   "presence": 0.0444
+  },
+  "Twitch": {
+   "games": 4,
+   "picks": 4,
+   "bans": 3,
+   "wins": 2,
+   "winRate": 0.5,
+   "pickRate": 0.0017,
+   "banRate": 0.0013,
+   "presence": 0.0031
+  },
+  "Udyr": {
+   "games": 23,
+   "picks": 23,
+   "bans": 18,
+   "wins": 8,
+   "winRate": 0.3478,
+   "pickRate": 0.01,
+   "banRate": 0.0078,
+   "presence": 0.0179
+  },
+  "Urgot": {
+   "games": 8,
+   "picks": 8,
+   "bans": 0,
+   "wins": 1,
+   "winRate": 0.125,
+   "pickRate": 0.0035,
+   "banRate": 0.0,
+   "presence": 0.0035
+  },
+  "Varus": {
+   "games": 516,
+   "picks": 516,
+   "bans": 982,
+   "wins": 291,
+   "winRate": 0.564,
+   "pickRate": 0.2248,
+   "banRate": 0.4279,
+   "presence": 0.6527
+  },
+  "Vayne": {
+   "games": 6,
+   "picks": 6,
+   "bans": 1,
+   "wins": 2,
+   "winRate": 0.3333,
+   "pickRate": 0.0026,
+   "banRate": 0.0004,
+   "presence": 0.0031
+  },
+  "Veigar": {
+   "games": 4,
+   "picks": 4,
+   "bans": 0,
+   "wins": 2,
+   "winRate": 0.5,
+   "pickRate": 0.0017,
+   "banRate": 0.0,
+   "presence": 0.0017
+  },
+  "Vex": {
+   "games": 3,
+   "picks": 3,
+   "bans": 1,
+   "wins": 2,
+   "winRate": 0.6667,
+   "pickRate": 0.0013,
+   "banRate": 0.0004,
+   "presence": 0.0017
+  },
+  "Vi": {
+   "games": 456,
+   "picks": 456,
+   "bans": 969,
+   "wins": 223,
+   "winRate": 0.489,
+   "pickRate": 0.1987,
+   "banRate": 0.4222,
+   "presence": 0.6209
+  },
+  "Viego": {
+   "games": 127,
+   "picks": 127,
+   "bans": 58,
+   "wins": 57,
+   "winRate": 0.4488,
+   "pickRate": 0.0553,
+   "banRate": 0.0253,
+   "presence": 0.0806
+  },
+  "Viktor": {
+   "games": 325,
+   "picks": 325,
+   "bans": 218,
+   "wins": 143,
+   "winRate": 0.44,
+   "pickRate": 0.1416,
+   "banRate": 0.095,
+   "presence": 0.2366
+  },
+  "Vladimir": {
+   "games": 20,
+   "picks": 20,
+   "bans": 2,
+   "wins": 9,
+   "winRate": 0.45,
+   "pickRate": 0.0087,
+   "banRate": 0.0009,
+   "presence": 0.0096
+  },
+  "Volibear": {
+   "games": 19,
+   "picks": 19,
+   "bans": 13,
+   "wins": 11,
+   "winRate": 0.5789,
+   "pickRate": 0.0083,
+   "banRate": 0.0057,
+   "presence": 0.0139
+  },
+  "Warwick": {
+   "games": 5,
+   "picks": 5,
+   "bans": 15,
+   "wins": 3,
+   "winRate": 0.6,
+   "pickRate": 0.0022,
+   "banRate": 0.0065,
+   "presence": 0.0087
+  },
+  "Wukong": {
+   "games": 448,
+   "picks": 448,
+   "bans": 268,
+   "wins": 228,
+   "winRate": 0.5089,
+   "pickRate": 0.1952,
+   "banRate": 0.1168,
+   "presence": 0.312
+  },
+  "Xayah": {
+   "games": 288,
+   "picks": 288,
+   "bans": 232,
+   "wins": 158,
+   "winRate": 0.5486,
+   "pickRate": 0.1255,
+   "banRate": 0.1011,
+   "presence": 0.2266
+  },
+  "Xerath": {
+   "games": 6,
+   "picks": 6,
+   "bans": 1,
+   "wins": 2,
+   "winRate": 0.3333,
+   "pickRate": 0.0026,
+   "banRate": 0.0004,
+   "presence": 0.0031
+  },
+  "Xin Zhao": {
+   "games": 679,
+   "picks": 679,
+   "bans": 222,
+   "wins": 344,
+   "winRate": 0.5066,
+   "pickRate": 0.2959,
+   "banRate": 0.0967,
+   "presence": 0.3926
+  },
+  "Yasuo": {
+   "games": 22,
+   "picks": 22,
+   "bans": 18,
+   "wins": 8,
+   "winRate": 0.3636,
+   "pickRate": 0.0096,
+   "banRate": 0.0078,
+   "presence": 0.0174
+  },
+  "Yone": {
+   "games": 306,
+   "picks": 306,
+   "bans": 779,
+   "wins": 174,
+   "winRate": 0.5686,
+   "pickRate": 0.1333,
+   "banRate": 0.3394,
+   "presence": 0.4728
+  },
+  "Yorick": {
+   "games": 208,
+   "picks": 208,
+   "bans": 137,
+   "wins": 98,
+   "winRate": 0.4712,
+   "pickRate": 0.0906,
+   "banRate": 0.0597,
+   "presence": 0.1503
+  },
+  "Yunara": {
+   "games": 116,
+   "picks": 116,
+   "bans": 345,
+   "wins": 68,
+   "winRate": 0.5862,
+   "pickRate": 0.0505,
+   "banRate": 0.1503,
+   "presence": 0.2009
+  },
+  "Yuumi": {
+   "games": 10,
+   "picks": 10,
+   "bans": 2,
+   "wins": 3,
+   "winRate": 0.3,
+   "pickRate": 0.0044,
+   "banRate": 0.0009,
+   "presence": 0.0052
+  },
+  "Zac": {
+   "games": 6,
+   "picks": 6,
+   "bans": 4,
+   "wins": 3,
+   "winRate": 0.5,
+   "pickRate": 0.0026,
+   "banRate": 0.0017,
+   "presence": 0.0044
+  },
+  "Zed": {
+   "games": 42,
+   "picks": 42,
+   "bans": 21,
+   "wins": 21,
+   "winRate": 0.5,
+   "pickRate": 0.0183,
+   "banRate": 0.0092,
+   "presence": 0.0275
+  },
+  "Zeri": {
+   "games": 129,
+   "picks": 129,
+   "bans": 55,
+   "wins": 60,
+   "winRate": 0.4651,
+   "pickRate": 0.0562,
+   "banRate": 0.024,
+   "presence": 0.0802
+  },
+  "Ziggs": {
+   "games": 123,
+   "picks": 123,
+   "bans": 137,
+   "wins": 61,
+   "winRate": 0.4959,
+   "pickRate": 0.0536,
+   "banRate": 0.0597,
+   "presence": 0.1133
+  },
+  "Zilean": {
+   "games": 4,
+   "picks": 4,
+   "bans": 1,
+   "wins": 1,
+   "winRate": 0.25,
+   "pickRate": 0.0017,
+   "banRate": 0.0004,
+   "presence": 0.0022
+  },
+  "Zoe": {
+   "games": 12,
+   "picks": 12,
+   "bans": 4,
+   "wins": 7,
+   "winRate": 0.5833,
+   "pickRate": 0.0052,
+   "banRate": 0.0017,
+   "presence": 0.007
+  },
+  "Zyra": {
+   "games": 82,
+   "picks": 82,
+   "bans": 154,
+   "wins": 36,
+   "winRate": 0.439,
+   "pickRate": 0.0357,
+   "banRate": 0.0671,
+   "presence": 0.1028
+  }
+ }
+}

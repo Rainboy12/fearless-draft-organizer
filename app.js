@@ -105,7 +105,7 @@ function renderSetup() {
   if (AGG && AGG.meta) {
     $('dataNote').textContent = `Stats: ${AGG.meta.series_count} pro series (${AGG.meta.leagues.join(', ')}) · ` +
       `${AGG.meta.champions_with_data} champions with pro data · ${AGG.meta.generated} · ` +
-      'Derived aggregates only — no raw GRID data is shipped.';
+      'Derived aggregates only — no raw match data is shipped.';
   }
 }
 
@@ -236,7 +236,7 @@ function renderPool() {
     const statusLabel = { available: 'Available', picked: 'Picked · this game', banned: 'Banned · this game', locked: 'Fearless-locked', nodata: 'No pro data yet' }[status];
     btn.innerHTML = `<div class="name">${c.name}</div><div class="roles">${c.roles.join(' · ')}</div>` +
       (st ? `<div class="stats"><b>${(st.winRate * 100).toFixed(0)}% WR</b> · ${(st.pickRate * 100).toFixed(0)}% pick · ${(st.banRate * 100).toFixed(0)}% ban<br>${st.games} series games · ${st.wins}W–${st.games - st.wins}L</div>`
-           : `<div class="stats muted">Not picked/banned in the GRID pro sample.</div>`) +
+           : `<div class="stats muted">Not picked/banned in the 2025 pro sample.</div>`) +
       `<div class="status">${statusLabel}</div>`;
     btn.onclick = () => assignChampion(c.name, status);
     grid.appendChild(btn);

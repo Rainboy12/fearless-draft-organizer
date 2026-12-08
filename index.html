@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Fearless Draft Organizer — LoL Macro Scouting &amp; Draft Management</title>
-<meta name="description" content="Modular Draft Organizer for League of Legends with full Fearless Draft support. Champion pool, pick/ban tracking, series memory and GRID-derived draft recommendations for coaches and analysts. Built for the Cloud9 x JetBrains Sky's The Limit hackathon (Category 2).">
+<meta name="description" content="Modular Draft Organizer for League of Legends with full Fearless Draft support. Champion pool, pick/ban tracking, series memory and 2025 pro aggregate (Leaguepedia) draft recommendations for coaches and analysts. Built for the Cloud9 x JetBrains Sky's The Limit hackathon (Category 2).">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -39,13 +39,13 @@
       </label>
       <label>Data scope
         <select id="dataScope">
-          <option value="all" selected>All leagues (GRID aggregates)</option>
+          <option value="all" selected>All leagues (2025 pro aggregates)</option>
         </select>
       </label>
     </div>
     <div class="game-tabs" id="gameTabs"></div>
     <div class="scoreboard" id="scoreboard"></div>
-    <p class="hint" id="dataNote">Loading GRID-derived aggregates&hellip;</p>
+    <p class="hint" id="dataNote">Loading 2025 pro aggregates&hellip;</p>
   </section>
 
   <div class="layout">
@@ -84,7 +84,7 @@
 
   <!-- Recommendations -->
   <section class="card">
-    <h2>Coach recommendations <span class="muted small">from GRID aggregates &mdash; only champions still available under Fearless rules</span></h2>
+    <h2>Coach recommendations <span class="muted small">from 2025 pro aggregates (Leaguepedia) &mdash; only champions still available under Fearless rules</span></h2>
     <div class="rec-grid" id="recGrid"></div>
   </section>
 
@@ -122,10 +122,10 @@
     <h2>How this helps a coach</h2>
     <ol class="coach-list">
       <li><strong>See the shrinking pool.</strong> Fearless Draft removes every previously picked champion. The lock panel and per-role pool counts show exactly what is left before game 4 and 5.</li>
-      <li><strong>Draft with evidence, not vibes.</strong> Every champion card carries its pro win rate and presence from 745 GRID LoL series (LCK, LEC, LTA North/South, LCS). Recommendations rank only the champions still legally pickable.</li>
+      <li><strong>Draft with evidence, not vibes.</strong> Every champion card carries its pro win rate and presence from 934 pro series in the 2025 season (LCK, LEC, LPL, LTA North/South, First Stand, MSI, Worlds, Esports World Cup). Recommendations rank only the champions still legally pickable.</li>
       <li><strong>Plan the whole series, not one game.</strong> Save a strong pocket pick for game 5 and it stays available; burn it in game 1 and it is gone. The series view makes that trade-off visible.</li>
     </ol>
-    <p class="muted small">Data: derived aggregates (win rate, pick/ban rate) computed from the official GRID starter dataset for this hackathon. Raw GRID data is never shipped in this repo or site. See <a href="METHODOLOGY.md">METHODOLOGY.md</a>.</p>
+    <p class="muted small">Data: derived aggregates (win rate, pick/ban rate) computed from public Leaguepedia 2025 pro season data. No raw match data is shipped in this repo or site. See <a href="METHODOLOGY.md">METHODOLOGY.md</a>.</p>
   </section>
 </main>
 
